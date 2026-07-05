@@ -24,3 +24,4 @@ claude.md
 **/tests/parity/workspaces
 **/tests/parity/generated
 **/__pycache__
+config.bat
